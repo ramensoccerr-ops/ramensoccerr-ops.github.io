@@ -1,5 +1,11 @@
 [
   {
+    "id": "6846487268",
+    "name": "ランチ家計簿",
+    "description": "今日のランチ、いくらまで使える？\nお昼ごはん専用の家計簿",
+    "iconUrl": "https://ramensoccerr-ops.github.io/icons/lunch-kakeibo.jpg"
+  },
+  {
     "id": "6821407859",
     "name": "グリログ",
     "description": "テーマパークで会えたキャラとのグリーティングを記録。\n会えたキャラが図鑑に集まる！",
