@@ -1,5 +1,11 @@
 [
   {
+    "id": "6847116399",
+    "name": "重ねパズル",
+    "description": "色のパネルを重ねて、見本と同じ絵に！\n重ねる順番を考える全200問のパズル",
+    "iconUrl": "https://ramensoccerr-ops.github.io/icons/kasane-puzzle.jpg"
+  },
+  {
     "id": "6846487268",
     "name": "ランチ家計簿",
     "description": "今日のランチ、いくらまで使える？\nお昼ごはん専用の家計簿",
